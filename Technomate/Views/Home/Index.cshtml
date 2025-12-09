@@ -1,0 +1,196 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Index - technomate</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <!-- =======================================================
+    * Template Name: Eterna
+    * Template URL: https://bootstrapmade.com/eterna-free-multipurpose-bootstrap-template/
+    * Updated: Jun 25 2025 with Bootstrap v5.3.6
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+</head>
+
+<body class="index-page">
+
+    @{
+        ViewData["Title"] = "Home";
+        Layout = "~/Views/Shared/_Layout.cshtml";
+    }
+
+    <main class="main">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+
+            <div id="hero-carousel" class="carousel slide carousel-fade"
+                 data-bs-ride="carousel" data-bs-interval="5000">
+
+                <div class="carousel-item active">
+                    <img src="~/assets/img/hero-carousel/hero-carousel-1.jpg" alt="">
+                    <div class="carousel-container">
+                        <h2>Welcome to <span>Technomate</span></h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a asp-controller="Home" asp-action="About" class="btn-get-started">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="~/assets/img/hero-carousel/hero-carousel-2.jpg" alt="">
+                    <div class="carousel-container">
+                        <h2>At vero eos et accusamus</h2>
+                        <p>Nam libero tempore, cum soluta nobis est eligendi.</p>
+                        <a asp-controller="Home" asp-action="About" class="btn-get-started">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="~/assets/img/hero-carousel/hero-carousel-3.jpg" alt="">
+                    <div class="carousel-container">
+                        <h2>Temporibus autem quibusdam</h2>
+                        <p>Beatae vitae dicta sunt explicabo.</p>
+                        <a asp-controller="Home" asp-action="About" class="btn-get-started">Get Started</a>
+                    </div>
+                </div>
+
+                <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bi bi-chevron-left"></span>
+                </a>
+
+                <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bi bi-chevron-right"></span>
+                </a>
+
+            </div>
+
+            <div class="featured container mt-5">
+                <div class="row gy-4">
+
+                    <div class="col-lg-4 d-flex" data-aos="fade-up">
+                        <div class="featured-item position-relative">
+                            <div class="icon"><i class="bi bi-bounding-box-circles icon"></i></div>
+                            <h4><a href="#" class="stretched-link">Sed ut perspici</a></h4>
+                            <p>Duis aute irure dolor in reprehenderit.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+                        <div class="featured-item position-relative">
+                            <div class="icon"><i class="bi bi-calendar4-week icon"></i></div>
+                            <h4><a href="#" class="stretched-link">Magni Dolores</a></h4>
+                            <p>Excepteur sint occaecat cupidatat.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+                        <div class="featured-item position-relative">
+                            <div class="icon"><i class="bi bi-broadcast icon"></i></div>
+                            <h4><a href="#" class="stretched-link">Nemo Enim</a></h4>
+                            <p>At vero eos et accusamus.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container" data-aos="fade-up">
+                <div class="row gy-4">
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <img src="~/assets/img/about.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-lg-6 order-2 order-lg-1 content">
+                        <h3>Voluptatem dignissimos provident</h3>
+                        <p class="fst-italic">Lorem ipsum dolor sit amet.</p>
+                        <ul>
+                            <li><i class="bi bi-check2-all"></i> Ullamco laboris nisi</li>
+                            <li><i class="bi bi-check2-all"></i> Duis aute irure dolor</li>
+                            <li><i class="bi bi-check2-all"></i> Excepteur sint occaecat</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="row gy-4">
+                    @{
+                        string[] services = { "Nesciunt Mete", "Eosle Commodi", "Ledo Markt",
+                                        "Asperiores Commodit", "Velit Doloremque", "Dolori Architecto" };
+                        foreach (var s in services)
+                        {
+                            <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                                <div class="service-item position-relative">
+                                    <div class="icon"><i class="bi bi-activity"></i></div>
+                                    <h3>@s</h3>
+                                    <p>Sample description for @s</p>
+                                </div>
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
